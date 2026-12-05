@@ -50,10 +50,17 @@ Open **[exp365.vercel.app](https://exp365.vercel.app)** on any device. Sign in w
 **Option C — PWA**
 On the web app, use your browser's *"Install app"* option for a full-screen, offline-capable install.
 
-## 🆕 What's new in v2.0.1
+## 🆕 What's new in v2.0.2
+
+- Page content no longer slides under the fixed header on edge-to-edge Android phones
+
+<details>
+<summary>📜 What was new in v2.0.1</summary>
 
 - Fullscreen edge-to-edge display on Android (header/footer respect the notch &amp; system bars)
 - Google sign-in button shown but inactive with a clear note (email &amp; guest work fully)
+
+</details>
 
 <details>
 <summary>📜 What was new in v2.0.0</summary>
