@@ -50,7 +50,15 @@ Open **[exp365.vercel.app](https://exp365.vercel.app)** on any device. Sign in w
 **Option C — PWA**
 On the web app, use your browser's *"Install app"* option for a full-screen, offline-capable install.
 
-## 🆕 What's new in v2.0.0
+## 🆕 What's new in v2.0.1
+
+- Fullscreen edge-to-edge display on Android (header/footer respect the notch ## 🆕 What's new in v2.0.0 system bars)
+- Google sign-in button shown but inactive with a clear note (email ## 🆕 What's new in v2.0.0 guest work fully)
+
+<details>
+<summary>📜 What was new in v2.0.0</summary>
+
+
 
 - Complete redesign: deep-indigo premium UI, light/dark themes, modern hero card &amp; charts
 - Cloud sync &amp; backup (Firebase) — data follows you across devices
