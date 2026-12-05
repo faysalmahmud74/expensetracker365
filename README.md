@@ -1,52 +1,79 @@
+<div align="center">
+
+<img src="assets/logo.png" alt="Expense Tracker 365" width="260" />
+
 # Expense Tracker 365
 
-**Expense Tracker 365** is a simple, intuitive, and lightweight Android app designed to help you keep track of your daily income and expenses. Whether you're budgeting monthly or just want to understand your spending habits, this app gives you all the essential features without the complexity.
+**Track. Budget. Sync. — your money, beautifully.**
+
+[![Latest Release](https://img.shields.io/github/v/release/faysalmahmud74/expensetracker365?label=Release&color=5b55e0&style=for-the-badge)](https://github.com/faysalmahmud74/expensetracker365/releases/latest)
+[![Web App](https://img.shields.io/badge/Web%20App-exp365.vercel.app-0b1220?style=for-the-badge&logo=vercel&logoColor=white)](https://exp365.vercel.app)
+[![License](https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge)](LICENSE)
+
+*Offline-first expense tracker with budgets, savings goals, recurring transactions and automatic cloud backup — on the **web**, as a **PWA**, and on **Android**. In English &amp; বাংলা, light &amp; dark.*
+
+[🌐 Open the Web App](https://exp365.vercel.app) · [📱 Download APK](https://github.com/faysalmahmud74/expensetracker365/releases/latest) · [💻 Source Code](https://github.com/faysalmahmud74/expense-tracker) · [🖥️ Landing Page](https://faysalmahmud74.github.io/expensetracker365/)
+
+</div>
 
 ---
 
-## 📱 Features
-- Add income/expense transactions
-- Add, edit, and delete transactions (income/expense)
-- Pie chart overview of your income and expenses
-- Filter transactions by date or amount (ascending/descending)
-- Search and sort features
-- Language support
-- Extensive reports
-- Clean, compact, and mobile-first responsive UI
-- All data stored locally — private and secure
+## 📸 Screenshots — v2.0.0
 
-## 🧪 Tested on:
-- Android 10+
-- Xiaomi, Samsung, OnePlus devices
+| Dashboard · Light | Dashboard · Dark | Login &amp; Cloud Sync |
+|:---:|:---:|:---:|
+| <img src="assets/dashboard-light.png" width="280" /> | <img src="assets/dashboard-dark.png" width="280" /> | <img src="assets/login.png" width="280" /> |
+
+| Android · Phone | Android · বাংলা |
+|:---:|:---:|
+| <img src="assets/dashboard-mobile.png" width="200" /> | <img src="assets/dashboard-bn-mobile.png" width="200" /> |
+
+## ✨ Features
+
+| | | |
+|---|---|---|
+| 💰 **Income & expenses** — suggestion chips, category icons, undo-delete | 🎯 **Budgets** — monthly limits, progress bars, 80%/100% overspend alerts | 🏆 **Savings goals** — targets, deadlines, quick contributions |
+| 🔁 **Recurring rules** — auto-posted salary/rent/bills + Android reminders | 📊 **Trendy charts** — gradient areas, donuts, MoM insights, savings rate | ☁️ **Cloud sync** — Google/email sign-in, automatic cross-device backup |
+| 📴 **Offline-first** — everything works with zero internet; changes queue &amp; sync later | 🔒 **App lock** — PIN + fingerprint/face unlock | 🌐 **One codebase** — web, installable PWA, and Android APK |
+| 🇧🇩 **English &amp; বাংলা** — Bengali digits &amp; dates, currency of your choice | 📄 **Export** — CSV, Bengali PDF, JSON backup with merge/replace restore | 🧮 **Floating calculator** — premium dark keypad, physical keyboard support |
 
 ## 🚀 Installation
-1. Download the APK from the [Releases page](https://github.com/faysalmahmud74/expensetracker365/releases)
-2. Enable "Install from unknown sources"
-3. Tap on APK to install
 
-## 📷 Screenshots
-![Untitled design](https://github.com/user-attachments/assets/8091cd40-c143-4a7c-901e-e5443d87736a)
+**Option A — Android APK**
+1. Download `Expense-Tracker-365-v2.0.0.apk` from the [Releases page](https://github.com/faysalmahmud74/expensetracker365/releases/latest)
+2. Allow *"install from unknown sources"* for your file manager
+3. Tap the APK → install → done
 
+**Option B — Web app (no install)**
+Open **[exp365.vercel.app](https://exp365.vercel.app)** on any device. Sign in with email or Google to sync across phone and laptop.
 
-## 🆕 Changelog
-**v1.1.1**
-- Version 1.1.1 – UI Enhancements & Bug Fix - 25 May, 2025
+**Option C — PWA**
+On the web app, use your browser's *"Install app"* option for a full-screen, offline-capable install.
+
+## 🆕 What's new in v2.0.0
+
+- Complete redesign: deep-indigo premium UI, light/dark themes, modern hero card &amp; charts
+- Cloud sync &amp; backup (Firebase) — data follows you across devices
+- Budgets, savings goals, recurring transactions with reminders
+- Search, insights, category management with icons &amp; colors
+- App lock with PIN + biometrics, onboarding walkthrough, in-app user guide
+- Full বাংলা localization with Bengali numerals
+- PWA support + 57 automated tests + end-to-end test suite
+
+<details>
+<summary>📜 Older releases</summary>
+
+**v1.1.1** — UI Enhancements &amp; Bug Fix (25 May 2025)
+**v1.0.0** — Initial release
+
+</details>
 
 ---
 
-## ☕ Support the Developer
+<div align="center">
 
-If you found this app useful, consider buying me a coffee! Your support helps me keep building awesome free apps like this one.
+Made with 💜 by [Faysal Mahmud](https://github.com/faysalmahmud74) · [MIT License](LICENSE)
 
-[![Buy Me a Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/faysalmahmud)
+⭐ Found it useful? **Star this repo!**
 
----
-
-## License
-
-This project is licensed for personal and non-commercial use only.  
-See the [LICENSE](LICENSE) file for details.
-
----
-
-> Made with ❤️ by Faysal Mahmud
+</div>
