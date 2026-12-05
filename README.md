@@ -52,13 +52,11 @@ On the web app, use your browser's *"Install app"* option for a full-screen, off
 
 ## 🆕 What's new in v2.0.1
 
-- Fullscreen edge-to-edge display on Android (header/footer respect the notch ## 🆕 What's new in v2.0.0 system bars)
-- Google sign-in button shown but inactive with a clear note (email ## 🆕 What's new in v2.0.0 guest work fully)
+- Fullscreen edge-to-edge display on Android (header/footer respect the notch &amp; system bars)
+- Google sign-in button shown but inactive with a clear note (email &amp; guest work fully)
 
 <details>
 <summary>📜 What was new in v2.0.0</summary>
-
-
 
 - Complete redesign: deep-indigo premium UI, light/dark themes, modern hero card &amp; charts
 - Cloud sync &amp; backup (Firebase) — data follows you across devices
@@ -67,6 +65,8 @@ On the web app, use your browser's *"Install app"* option for a full-screen, off
 - App lock with PIN + biometrics, onboarding walkthrough, in-app user guide
 - Full বাংলা localization with Bengali numerals
 - PWA support + 57 automated tests + end-to-end test suite
+
+</details>
 
 <details>
 <summary>📜 Older releases</summary>
