@@ -50,9 +50,17 @@ Open **[exp365.vercel.app](https://exp365.vercel.app)** on any device. Sign in w
 **Option C — PWA**
 On the web app, use your browser's *"Install app"* option for a full-screen, offline-capable install.
 
-## 🆕 What's new in v2.0.2
+## 🆕 What's new in v2.0.3
+
+- Monthly expense limit (total) with 80%/100% warnings — set it on the Budgets page, track it on the dashboard hero
+- Reports page redesign: icon header with live count, filter toolbar with reset, modern rows, proper desktop fit
+
+<details>
+<summary>📜 What was new in v2.0.2</summary>
 
 - Page content no longer slides under the fixed header on edge-to-edge Android phones
+
+</details>
 
 <details>
 <summary>📜 What was new in v2.0.1</summary>
