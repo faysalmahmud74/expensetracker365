@@ -40,7 +40,7 @@
 ## 🚀 Installation
 
 **Option A — Android APK**
-1. Download `Expense-Tracker-365-v2.0.0.apk` from the [Releases page](https://github.com/faysalmahmud74/expensetracker365/releases/latest)
+1. Download `Expense-Tracker-365-v2.0.4.apk` from the [Releases page](https://github.com/faysalmahmud74/expensetracker365/releases/latest)
 2. Allow *"install from unknown sources"* for your file manager
 3. Tap the APK → install → done
 
@@ -50,10 +50,18 @@ Open **[exp365.vercel.app](https://exp365.vercel.app)** on any device. Sign in w
 **Option C — PWA**
 On the web app, use your browser's *"Install app"* option for a full-screen, offline-capable install.
 
-## 🆕 What's new in v2.0.3
+## 🆕 What's new in v2.0.4
+
+- Chart page: **Top Incomes &amp; Top Expenses** — the top 5 categories of any month, ranked with share bars and percentages
+- Chart cards polished to match the app's design language
+
+<details>
+<summary>📜 What was new in v2.0.3</summary>
 
 - Monthly expense limit (total) with 80%/100% warnings — set it on the Budgets page, track it on the dashboard hero
 - Reports page redesign: icon header with live count, filter toolbar with reset, modern rows, proper desktop fit
+
+</details>
 
 <details>
 <summary>📜 What was new in v2.0.2</summary>
