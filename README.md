@@ -36,11 +36,12 @@
 | 🔁 **Recurring rules** — auto-posted salary/rent/bills + Android reminders | 📊 **Trendy charts** — gradient areas, donuts, MoM insights, savings rate | ☁️ **Cloud sync** — Google/email sign-in, automatic cross-device backup |
 | 📴 **Offline-first** — everything works with zero internet; changes queue &amp; sync later | 🔒 **App lock** — PIN + fingerprint/face unlock | 🌐 **One codebase** — web, installable PWA, and Android APK |
 | 🇧🇩 **English &amp; বাংলা** — Bengali digits &amp; dates, currency of your choice | 📄 **Export** — CSV, Bengali PDF, JSON backup with merge/replace restore | 🧮 **Floating calculator** — premium dark keypad, physical keyboard support |
+| 💳 **Accounts** — banks &amp; credit/debit cards, balance tracking | 🪪 **Real card UI** — Visa/Mastercard/Amex designs, EMV chip, only the last 4 digits ever stored | 🎠 **Card carousel** — fanned bundle opens a floating swipe carousel with per-card details |
 
 ## 🚀 Installation
 
 **Option A — Android APK**
-1. Download `Expense-Tracker-365-v2.0.4.apk` from the [Releases page](https://github.com/faysalmahmud74/expensetracker365/releases/latest)
+1. Download `Expense-Tracker-365-v2.1.0.apk` from the [Releases page](https://github.com/faysalmahmud74/expensetracker365/releases/latest)
 2. Allow *"install from unknown sources"* for your file manager
 3. Tap the APK → install → done
 
@@ -50,10 +51,21 @@ Open **[exp365.vercel.app](https://exp365.vercel.app)** on any device. Sign in w
 **Option C — PWA**
 On the web app, use your browser's *"Install app"* option for a full-screen, offline-capable install.
 
-## 🆕 What's new in v2.0.4
+## 🆕 What's new in v2.1.0
+
+- **Accounts (Wallet) tab** — add banks and credit/debit cards, track every balance in one place
+- **Realistic card UI** — Visa / Mastercard / Amex designs with EMV chip and contactless mark; only the last 4 digits are ever stored, shown as `XXXX XXXX XXXX 1365`
+- **Card bundle &amp; carousel** — multiple cards fan into a bundle; tap to open a floating swipe carousel with per-card details
+- **Total balance hero** — banks + debit cards − credit card dues, with a live breakdown
+- Accounts sync to the cloud and are included in JSON backups · new User Guide section · full English &amp; বাংলা
+
+<details>
+<summary>📜 What was new in v2.0.4</summary>
 
 - Chart page: **Top Incomes &amp; Top Expenses** — the top 5 categories of any month, ranked with share bars and percentages
 - Chart cards polished to match the app's design language
+
+</details>
 
 <details>
 <summary>📜 What was new in v2.0.3</summary>
