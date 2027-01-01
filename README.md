@@ -51,9 +51,16 @@ Open **[exp365.vercel.app](https://exp365.vercel.app)** on any device. Sign in w
 **Option C — PWA**
 On the web app, use your browser's *"Install app"* option for a full-screen, offline-capable install.
 
-## 🆕 What's new in v2.2.3
+## 🆕 What's new in v2.2.4
+
+- **Updater fix** — reliable in-app APK download, and if anything ever fails the app opens the download page in your browser so you're never stuck
+
+<details>
+<summary>📜 What was new in v2.2.3</summary>
 
 - **The updater is live** — from this version on, the app detects new GitHub releases and updates itself: popup → download → install, no browser needed
+
+</details>
 
 <details>
 <summary>📜 What was new in v2.2.2</summary>
