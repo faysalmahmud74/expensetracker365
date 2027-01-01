@@ -41,7 +41,7 @@
 ## 🚀 Installation
 
 **Option A — Android APK**
-1. Download `Expense-Tracker-365-v2.1.0.apk` from the [Releases page](https://github.com/faysalmahmud74/expensetracker365/releases/latest)
+1. Download `Expense-Tracker-365-v2.2.0.apk` from the [Releases page](https://github.com/faysalmahmud74/expensetracker365/releases/latest)
 2. Allow *"install from unknown sources"* for your file manager
 3. Tap the APK → install → done
 
@@ -51,13 +51,24 @@ Open **[exp365.vercel.app](https://exp365.vercel.app)** on any device. Sign in w
 **Option C — PWA**
 On the web app, use your browser's *"Install app"* option for a full-screen, offline-capable install.
 
-## 🆕 What's new in v2.1.0
+## 🆕 What's new in v2.2.0
+
+- **Smart categories** — type a title like "bike fuel" and the app suggests the right category from your history; a move-transactions tool merges categories without losing history
+- **Dashboard wallet snapshot** — bank &amp; debit balances and credit card dues with a smart insight line (after-dues amount, shortfall warning, largest due)
+- **Card drawer on the dashboard** — your fanned cards open the same floating swipe carousel as the Accounts tab; banks show as full-width cards
+- **Month-over-month trend** — see how this month's net compares to last month's right on the hero
+- Full mobile UI audit &amp; polish, complete English &amp; বাংলা
+
+<details>
+<summary>📜 What was new in v2.1.0</summary>
 
 - **Accounts (Wallet) tab** — add banks and credit/debit cards, track every balance in one place
 - **Realistic card UI** — Visa / Mastercard / Amex designs with EMV chip and contactless mark; only the last 4 digits are ever stored, shown as `XXXX XXXX XXXX 1365`
 - **Card bundle &amp; carousel** — multiple cards fan into a bundle; tap to open a floating swipe carousel with per-card details
 - **Total balance hero** — banks + debit cards − credit card dues, with a live breakdown
 - Accounts sync to the cloud and are included in JSON backups · new User Guide section · full English &amp; বাংলা
+
+</details>
 
 <details>
 <summary>📜 What was new in v2.0.4</summary>
