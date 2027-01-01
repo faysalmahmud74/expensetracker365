@@ -41,7 +41,7 @@
 ## 🚀 Installation
 
 **Option A — Android APK**
-1. Download `Expense-Tracker-365-v2.2.1.apk` from the [Releases page](https://github.com/faysalmahmud74/expensetracker365/releases/latest)
+1. Download `Expense-Tracker-365-v2.2.2.apk` from the [Releases page](https://github.com/faysalmahmud74/expensetracker365/releases/latest)
 2. Allow *"install from unknown sources"* for your file manager
 3. Tap the APK → install → done
 
@@ -51,10 +51,20 @@ Open **[exp365.vercel.app](https://exp365.vercel.app)** on any device. Sign in w
 **Option C — PWA**
 On the web app, use your browser's *"Install app"* option for a full-screen, offline-capable install.
 
-## 🆕 What's new in v2.2.1
+## 🆕 What's new in v2.2.2
+
+- **In-app updates** — the app checks GitHub once a day and pops up an update card with release notes; download and install the new APK without leaving the app (Settings → About also has a manual "Check for updates")
+- **Delete all data** — a Danger Zone in Settings wipes every transaction, account, budget, goal and setting from the device *and* the cloud, so a sync can never bring old data back
+- **New toast notifications** — compact, theme-aware pills at the bottom of the screen with colored icons
+- Full English &amp; বাংলা for every new screen
+
+<details>
+<summary>📜 What was new in v2.2.1</summary>
 
 - **Compact desktop wallet** — banks and summary on the left, your cards on the right (mobile unchanged)
 - **Fresh screenshots** — full name on cards, Mastercard on top, dark-mode dashboard in the mobile gallery
+
+</details>
 
 <details>
 <summary>📜 What was new in v2.2.0</summary>
