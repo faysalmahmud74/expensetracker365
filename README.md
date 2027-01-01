@@ -24,9 +24,9 @@
 |:---:|:---:|:---:|
 | <img src="assets/dashboard-light.png" width="280" /> | <img src="assets/dashboard-dark.png" width="280" /> | <img src="assets/login.png" width="280" /> |
 
-| Android · Phone | Android · বাংলা |
-|:---:|:---:|
-| <img src="assets/dashboard-mobile.png" width="200" /> | <img src="assets/dashboard-bn-mobile.png" width="200" /> |
+| Android · Phone | Android · Dark | Android · বাংলা | Android · Wallet |
+|:---:|:---:|:---:|:---:|
+| <img src="assets/dashboard-mobile.png" width="180" /> | <img src="assets/dashboard-mobile-dark.png" width="180" /> | <img src="assets/dashboard-bn-mobile.png" width="180" /> | <img src="assets/accounts-mobile.png" width="180" /> |
 
 ## ✨ Features
 
@@ -41,7 +41,7 @@
 ## 🚀 Installation
 
 **Option A — Android APK**
-1. Download `Expense-Tracker-365-v2.2.0.apk` from the [Releases page](https://github.com/faysalmahmud74/expensetracker365/releases/latest)
+1. Download `Expense-Tracker-365-v2.2.1.apk` from the [Releases page](https://github.com/faysalmahmud74/expensetracker365/releases/latest)
 2. Allow *"install from unknown sources"* for your file manager
 3. Tap the APK → install → done
 
@@ -51,13 +51,21 @@ Open **[exp365.vercel.app](https://exp365.vercel.app)** on any device. Sign in w
 **Option C — PWA**
 On the web app, use your browser's *"Install app"* option for a full-screen, offline-capable install.
 
-## 🆕 What's new in v2.2.0
+## 🆕 What's new in v2.2.1
+
+- **Compact desktop wallet** — banks and summary on the left, your cards on the right (mobile unchanged)
+- **Fresh screenshots** — full name on cards, Mastercard on top, dark-mode dashboard in the mobile gallery
+
+<details>
+<summary>📜 What was new in v2.2.0</summary>
 
 - **Smart categories** — type a title like "bike fuel" and the app suggests the right category from your history; a move-transactions tool merges categories without losing history
 - **Dashboard wallet snapshot** — bank &amp; debit balances and credit card dues with a smart insight line (after-dues amount, shortfall warning, largest due)
 - **Card drawer on the dashboard** — your fanned cards open the same floating swipe carousel as the Accounts tab; banks show as full-width cards
 - **Month-over-month trend** — see how this month's net compares to last month's right on the hero
 - Full mobile UI audit &amp; polish, complete English &amp; বাংলা
+
+</details>
 
 <details>
 <summary>📜 What was new in v2.1.0</summary>
